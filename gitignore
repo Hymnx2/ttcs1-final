@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual env
+.venv/
+venv/
+env/
+.env
+
+# Data (nếu lớn, dùng Git LFS hoặc download khi chạy)
+# data/*.csv   # bỏ comment nếu muốn loại trừ data
+
+# Models (tuỳ chọn – có thể commit để dùng luôn không cần retrain)
+# models/*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# macOS
+.DS_Store
+
+# Plots (generated)
+plots/
